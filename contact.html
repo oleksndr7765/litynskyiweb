@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакти — LAWWAY</title>
+<link rel="icon" href="assets/favicon.jpg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.header .brand img{width:56px;height:56px}
+.container{max-width:1100px;margin:0 auto;padding:28px}
+
+/* Нові стилі для форми та контактів */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Контактна інформація займає 1/3, форма - 2/3 */
+    gap: 40px;
+}
+.contact-info-block {
+    margin-bottom: 25px;
+}
+.contact-info-block strong {
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: var(--primary, #007bff); /* Виділяємо заголовок */
+}
+.contact-info-block strong span {
+    margin-right: 10px;
+    font-size: 1.4em;
+}
+.contact-info-block a {
+    text-decoration: none;
+    color: var(--muted, #ccc);
+    transition: color 0.2s;
+}
+.contact-info-block a:hover {
+    color: var(--primary, #007bff);
+}
+.form-input, .form-textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--muted, rgba(255,255,255,0.2));
+    background-color: var(--input-bg, rgba(255,255,255,0.05)); /* Легкий темний фон */
+    color: white;
+    font-family: inherit;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+.contact-form-card {
+    background-color: var(--card-bg, rgba(255, 255, 255, 0.05)); /* Виділяємо форму */
+    padding: 30px;
+    border-radius: 12px;
+}
+.btn-submit {
+    background-color: var(--primary, #007bff);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+  <div class="container" style="position:relative;z-index:2">
+    <header class="header fade-in" style="opacity:0">
+      <div class="brand">
+        <a class="logo-link" href="index.html" aria-label="LAWWAY головна">
+          <img class="logo-small" src="assets/telegram-cloud-photo-size-2-5235532853309804159-x.jpg" alt="LAWWAY логотип">
+        </a>
+        <div style="margin-left:8px">
+          <div style="font-family:Poppins,Arial;font-weight:700">LAWWAY</div>
+          <div style="font-size:12px;color:var(--muted)">Юридичний супровід • Літинський О.О.</div>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Навігація">
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про мене</a>
+        <a href="services.html">Послуги</a>
+        <a href="reviews.html">Відгуки</a>
+        <a href="pricing.html">Ціни</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </header>
+
+    
+<main>
+  <section class="section fade-in" style="opacity:0">
+    <h1>Зв'яжіться з нами❤️</h1>
+    <p style="color:var(--muted)">Ми цінуємо ваш час. Зв'яжіться з нами зручним способом, і ми гарантуємо відповідь протягом 15 хвилин у робочі дні.</p>
+    
+    <div class="card contact-grid">
+      
+      <div class="contact-details">
+        
+        <div class="contact-info-block">
+          <strong><span aria-hidden="true">📧</span>Електронна пошта</strong>
+          <a href="mailto:dooooovogo@gmail.com">dooooovogo@gmail.com</a>
+        </div>
+
+        <div class="contact-info-block">
+          <strong><span aria-hidden="true">📱</span>Телефон</strong>
+          <a href="tel:+380977770001">+380 97 777 0001</a>
+        </div>
+
+        <div class="contact-info-block">
+          <strong><span aria-hidden="true">💬</span>Онлайн-зв'язок</strong>
+          <a href="https://t.me/qw777wp" target="_blank" rel="noopener" style="margin-right: 15px;">Telegram</a>
+          </div>
+
+        <div style="margin-top: 30px;">
+          <h3>Графік роботи</h3>
+          <p style="color:var(--muted)">
+            Пн – Пт: 9:00 – 19:00 <br>
+            Сб – Нд: Вихідний (Термінові випадки – за запитом)
+          </p>
+        </div>
+        
+        <div style="margin-top: 20px;">
+          
+          
+        </div>
+
+      </div>
+
+      <div class="contact-form-card">
+        <h2>Надішліть нам повідомлення</h2>
+        <form action="mailto:dooooovogo@gmail.com" method="post" enctype="text/plain" onsubmit="alert('Дякую! Ваше повідомлення прийнято. Ми зв’яжемося з вами найближчим часом.');">
+          
+          <label style="display:block;margin-bottom:8px">Ваше Ім'я *</label>
+          <input required name="name" class="form-input" />
+          
+          <label style="display:block;margin-bottom:8px">Електронна пошта *</label>
+          <input required type="email" name="email" class="form-input" />
+          
+          <label style="display:block;margin-bottom:8px">Опис вашого питання *</label>
+          <textarea required name="message" class="form-textarea" rows="6"></textarea>
+          
+          <div style="margin-top:10px">
+            <button class="btn-submit" type="submit">Відправити запит</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+    <footer class="footer fade-in" style="opacity:0">
+      © LAWWAY — FEMP 3-13 Litynskyi — Всі права захищені.
+    </footer>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
